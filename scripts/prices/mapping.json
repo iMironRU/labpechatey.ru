@@ -482,19 +482,8 @@
    "flags": [],
    "factor": 1.121383
   },
-  "trodat-4924": {
-   "code": "4924",
-   "family": "ideal",
-   "series": "Printy",
-   "sap": [
-    "178589",
-    "178614",
-    "177196"
-   ],
-   "review": "в каталоге серия 'Printy', в прайсе раздел ideal"
-  },
   "trodat-4924-ideal": {
-   "code": "4924 Ideal",
+   "code": "4924 IDEAL",
    "family": "ideal",
    "series": "Ideal (P2)",
    "sap": [
@@ -506,7 +495,7 @@
    "purchase": 320.19,
    "rrp": 640.38,
    "flags": [],
-   "factor": 1.342953
+   "factor": 0.999407
   },
   "trodat-4925": {
    "code": "4925",
@@ -578,6 +567,19 @@
     "53407"
    ],
    "review": "в прайсе только самонаборный вариант"
+  },
+  "trodat-4928-typo": {
+   "code": "4928 TYPO/DB11",
+   "family": "printy",
+   "series": "Printy 4.0 typo",
+   "sap": [
+    "53407"
+   ],
+   "variants": 1,
+   "purchase": 1294.69,
+   "rrp": 2589.38,
+   "flags": [],
+   "factor": 1.000239
   },
   "trodat-4929": {
    "code": "4929",

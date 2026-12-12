@@ -9,8 +9,8 @@
  "generated": "2026-12-12",
  "counts": {
   "mounts": 116,
-  "in_price": 44,
-  "not_in_price": 17,
+  "in_price": 45,
+  "not_in_price": 16,
   "price_lines": 286
  },
  "rows": [
@@ -387,26 +387,14 @@
    "flags": ""
   },
   {
-   "id": "trodat-4924",
-   "model": "4924",
-   "series": "Printy",
-   "price": 930,
-   "rrp": null,
-   "purchase": null,
-   "factor": null,
-   "markup": null,
-   "status": "нет в прайсе",
-   "flags": ""
-  },
-  {
    "id": "trodat-4924-ideal",
-   "model": "4924 Ideal",
+   "model": "4924 IDEAL",
    "series": "Ideal (P2)",
-   "price": 860,
+   "price": 640,
    "rrp": 640.38,
    "purchase": 320.19,
-   "factor": 1.343,
-   "markup": 169.0,
+   "factor": 0.999,
+   "markup": 100.0,
    "status": "",
    "flags": ""
   },
@@ -468,6 +456,18 @@
    "factor": null,
    "markup": null,
    "status": "нет в прайсе",
+   "flags": ""
+  },
+  {
+   "id": "trodat-4928-typo",
+   "model": "4928 TYPO/DB11",
+   "series": "Printy 4.0 typo",
+   "price": 2590,
+   "rrp": 2589.38,
+   "purchase": 1294.69,
+   "factor": 1.0,
+   "markup": 100.0,
+   "status": "",
    "flags": ""
   },
   {

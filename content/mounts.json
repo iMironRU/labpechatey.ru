@@ -635,7 +635,7 @@
    "brand": "Trodat",
    "family": "IDEAL",
    "series": "Ideal (P2)",
-   "model": "4924 Ideal",
+   "model": "4924 IDEAL",
    "shape": "rect",
    "kind": "auto",
    "kindLabel": "Автоматическая",
@@ -643,10 +643,10 @@
    "lengthMm": 40.0,
    "widthMm": 40.0,
    "material": "Пластик",
-   "colors": "синий (по фото), см. ассортимент",
+   "colors": "чёрный, синий, красный",
    "kit": "Защитная крышка",
-   "price": 860,
-   "note": "Аналог Trodat 4924"
+   "price": 640,
+   "note": "Штамп 40×40 мм; заменил 4940"
   },
   {
    "id": "colop-printer-c30-(+cover)",
@@ -683,24 +683,6 @@
    "kit": null,
    "price": 880,
    "note": null
-  },
-  {
-   "id": "trodat-4924",
-   "brand": "Trodat",
-   "family": "Printy",
-   "series": "Printy",
-   "model": "4924",
-   "shape": "rect",
-   "kind": "auto",
-   "kindLabel": "Автоматическая",
-   "diameterMm": null,
-   "lengthMm": 40.0,
-   "widthMm": 40.0,
-   "material": "Пластик",
-   "colors": "чёрный",
-   "kit": "Защитная крышка",
-   "price": 930,
-   "note": "Заменила 4940; ресурс ~100 000 оттисков"
   },
   {
    "id": "trodat-4931",
@@ -1259,6 +1241,24 @@
    "kit": null,
    "price": 1290,
    "note": null
+  },
+  {
+   "id": "trodat-4928-typo",
+   "brand": "Trodat",
+   "family": "Printy",
+   "series": "Printy 4.0 typo",
+   "model": "4928 TYPO/DB11",
+   "shape": "rect",
+   "kind": "auto",
+   "kindLabel": "Автоматическая",
+   "diameterMm": null,
+   "lengthMm": 60.0,
+   "widthMm": 33.0,
+   "material": "Пластик",
+   "colors": "синий",
+   "kit": "Кассы со литерами в комплекте",
+   "price": 2590,
+   "note": "Самонаборный: 7 строк, литерами, без клише"
   },
   {
    "id": "trodat-4925",
