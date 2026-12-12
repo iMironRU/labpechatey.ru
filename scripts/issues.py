@@ -212,15 +212,23 @@ def main(argv=None) -> int:
         print("состояние сброшено на сейчас")
         return 0
 
+    if not STATE.exists():
+        # Первый запуск: не вываливать заказчику весь архив, а начать с «сейчас».
+        save_state({"since": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "seen": []})
+        print("первый запуск: отметка поставлена на сейчас, старые комментарии не рассылаются", file=sys.stderr)
+        return 0
+
     messages = watch()
     if not messages:
-        print("нового нет")
+        # stdout остаётся пустым: cron в режиме watchdog ничего не отправляет,
+        # когда нового нет. Для человека — строка в stderr.
+        print("нового нет", file=sys.stderr)
         return 0
     text = "\n\n".join(messages)
     print(text)
     if args.send:
         telegram_send("Задачи «Лаборатории печатей»\n\n" + text)
-        print(f"\nотправлено в Telegram: {len(messages)}")
+        print(f"отправлено в Telegram: {len(messages)}", file=sys.stderr)
     return 0
 
 
