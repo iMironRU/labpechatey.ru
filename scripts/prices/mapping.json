@@ -1,0 +1,817 @@
+{
+ "supplier": "Trodat (ООО «Тродат Рус»)",
+ "sourceDate": "2026-08-10",
+ "sourceFile": "trodat.xlsx",
+ "items": {
+  "trodat-44045": {
+   "code": "44045",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-44055": {
+   "code": "44055",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "45258"
+   ],
+   "variants": 1,
+   "purchase": 1012.18,
+   "rrp": 2024.36,
+   "flags": [],
+   "factor": 1.012666
+  },
+  "trodat-46019": {
+   "code": "46019",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "45207"
+   ],
+   "variants": 1,
+   "purchase": 461.21,
+   "rrp": 922.42,
+   "flags": [],
+   "factor": 1.192515
+  },
+  "trodat-46025": {
+   "code": "46025",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "45161"
+   ],
+   "variants": 1,
+   "purchase": 387.71,
+   "rrp": 700.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.3
+  },
+  "trodat-46042-ideal": {
+   "code": "46042 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "125308",
+    "125310",
+    "125311",
+    "125312",
+    "151432",
+    "151434",
+    "191406",
+    "191407",
+    "198958",
+    "198959"
+   ],
+   "variants": 10,
+   "purchase": 215.0,
+   "rrp": 430.0,
+   "flags": [
+    "Скидка не дается (круглые)"
+   ],
+   "factor": 1.534884
+  },
+  "trodat-46050": {
+   "code": "46050",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "189892"
+   ],
+   "variants": 1,
+   "purchase": 526.37,
+   "rrp": 1052.74,
+   "flags": [],
+   "factor": 0.987898
+  },
+  "trodat-4612": {
+   "code": "4612",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "93264"
+   ],
+   "variants": 1,
+   "purchase": 370.0,
+   "rrp": 740.0,
+   "flags": [
+    "Цена снижена!"
+   ],
+   "factor": 1.27027
+  },
+  "trodat-4630": {
+   "code": "4630",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "180896",
+    "180897",
+    "180895",
+    "180894"
+   ],
+   "variants": 4,
+   "purchase": 335.0,
+   "rrp": 670.0,
+   "flags": [
+    "Цена снижена!"
+   ],
+   "factor": 1.313433
+  },
+  "trodat-4642": {
+   "code": "4642",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "167142",
+    "167068",
+    "167071",
+    "167070",
+    "167148",
+    "167069",
+    "167149",
+    "198955",
+    "198956",
+    "198957"
+   ],
+   "variants": 10,
+   "purchase": 240.0,
+   "rrp": 480.0,
+   "flags": [
+    "Скидка не дается (круглые)"
+   ],
+   "factor": 1.604167
+  },
+  "trodat-4645": {
+   "code": "4645",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "153024"
+   ],
+   "variants": 1,
+   "purchase": 525.11,
+   "rrp": 960.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.177083
+  },
+  "trodat-4908": {
+   "code": "4908",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-4910": {
+   "code": "4910",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "53080"
+   ],
+   "variants": 1,
+   "purchase": 239.62,
+   "rrp": 479.24,
+   "flags": [],
+   "factor": 1.502379
+  },
+  "trodat-4910-ideal": {
+   "code": "4910 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "125414",
+    "125416",
+    "125415"
+   ],
+   "variants": 3,
+   "purchase": 180.0,
+   "rrp": 360.0,
+   "flags": [],
+   "factor": 1.722222
+  },
+  "trodat-4911": {
+   "code": "4911",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "43080",
+    "43076",
+    "43087",
+    "43084"
+   ],
+   "variants": 4,
+   "purchase": 248.85,
+   "rrp": 497.7,
+   "flags": [],
+   "factor": 1.466747
+  },
+  "trodat-4911-ideal": {
+   "code": "4911 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "125417",
+    "214833",
+    "125419",
+    "125418",
+    "204712",
+    "204713",
+    "204714",
+    "204115",
+    "204114"
+   ],
+   "variants": 9,
+   "purchase": 212.57,
+   "rrp": 380.0,
+   "flags": [
+    "Акция: летние цены!",
+    "Спец заказ"
+   ],
+   "factor": 1.657895
+  },
+  "trodat-4911/db-typo": {
+   "code": "4911/DB typo",
+   "family": "ideal",
+   "series": "Ideal typo",
+   "sap": [
+    "214130",
+    "161489",
+    "214133",
+    "214134",
+    "125426"
+   ],
+   "variants": 5,
+   "purchase": 211.61,
+   "rrp": 423.22,
+   "flags": [
+    "Спец заказ",
+    "Цена снижена!",
+    "новая упаковка"
+   ],
+   "factor": 3.331601
+  },
+  "trodat-4912": {
+   "code": "4912",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "43177",
+    "43153",
+    "43150",
+    "43148",
+    "43156"
+   ],
+   "variants": 5,
+   "purchase": 300.12,
+   "rrp": 600.24,
+   "flags": [],
+   "factor": 1.36612
+  },
+  "trodat-4912-ideal": {
+   "code": "4912 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "125420",
+    "125422",
+    "125421",
+    "204716",
+    "204717"
+   ],
+   "variants": 5,
+   "purchase": 256.36,
+   "rrp": 480.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.5
+  },
+  "trodat-4912/db-typo": {
+   "code": "4912/DB typo",
+   "family": "ideal",
+   "series": "Ideal typo",
+   "sap": [
+    "125427"
+   ],
+   "variants": 1,
+   "purchase": 722.36,
+   "rrp": 1444.72,
+   "flags": [],
+   "factor": 1.072872
+  },
+  "trodat-4913": {
+   "code": "4913",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "43183",
+    "43180",
+    "43189",
+    "43186"
+   ],
+   "variants": 4,
+   "purchase": 346.66,
+   "rrp": 693.32,
+   "flags": [],
+   "factor": 1.384642
+  },
+  "trodat-4913-ideal": {
+   "code": "4913 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "125423",
+    "125425",
+    "125424",
+    "204720",
+    "204721"
+   ],
+   "variants": 5,
+   "purchase": 296.12,
+   "rrp": 560.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.357143
+  },
+  "trodat-4913/db-typo": {
+   "code": "4913/DB typo",
+   "family": "ideal",
+   "series": "Ideal typo",
+   "sap": [
+    "154356",
+    "168226"
+   ],
+   "variants": 2,
+   "purchase": 777.92,
+   "rrp": 1555.84,
+   "flags": [
+    "Спец заказ",
+    "Цена снижена!",
+    "новый цвет корпуса"
+   ],
+   "factor": 1.401172
+  },
+  "trodat-4914": {
+   "code": "4914",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "52826"
+   ],
+   "variants": 1,
+   "purchase": 429.33,
+   "rrp": 858.66,
+   "flags": [],
+   "factor": 1.21119
+  },
+  "trodat-4915": {
+   "code": "4915",
+   "family": "printy",
+   "series": "Printy 4.0",
+   "sap": [
+    "53090",
+    "56885"
+   ],
+   "variants": 2,
+   "purchase": 478.51,
+   "rrp": 957.02,
+   "flags": [],
+   "factor": 1.180749
+  },
+  "trodat-4915-ideal": {
+   "code": "4915 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "125429",
+    "125431",
+    "125430"
+   ],
+   "variants": 3,
+   "purchase": 360.0,
+   "rrp": 720.0,
+   "flags": [],
+   "factor": 1.291667
+  },
+  "trodat-4916": {
+   "code": "4916",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "52908"
+   ],
+   "variants": 1,
+   "purchase": 508.22,
+   "rrp": 970.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.175258
+  },
+  "trodat-4917": {
+   "code": "4917",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "217019"
+   ],
+   "variants": 1,
+   "purchase": 490.31,
+   "rrp": 970.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.175258
+  },
+  "trodat-4918": {
+   "code": "4918",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "45202"
+   ],
+   "variants": 1,
+   "purchase": 632.05,
+   "rrp": 1140.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.131579
+  },
+  "trodat-4921": {
+   "code": "4921",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "52910"
+   ],
+   "variants": 1,
+   "purchase": 496.57,
+   "rrp": 993.14,
+   "flags": [],
+   "factor": 1.168013
+  },
+  "trodat-4922": {
+   "code": "4922",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "53087"
+   ],
+   "variants": 1,
+   "purchase": 553.64,
+   "rrp": 1107.28,
+   "flags": [],
+   "factor": 1.137924
+  },
+  "trodat-4923": {
+   "code": "4923",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "53093"
+   ],
+   "variants": 1,
+   "purchase": 584.1,
+   "rrp": 1168.2,
+   "flags": [],
+   "factor": 1.121383
+  },
+  "trodat-4924": {
+   "code": "4924",
+   "family": "ideal",
+   "series": "Printy",
+   "sap": [
+    "178589",
+    "178614",
+    "177196"
+   ],
+   "review": "в каталоге серия 'Printy', в прайсе раздел ideal"
+  },
+  "trodat-4924-ideal": {
+   "code": "4924 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "178589",
+    "178614",
+    "177196"
+   ],
+   "variants": 3,
+   "purchase": 320.19,
+   "rrp": 640.38,
+   "flags": [],
+   "factor": 1.342953
+  },
+  "trodat-4925": {
+   "code": "4925",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "53094"
+   ],
+   "variants": 1,
+   "purchase": 622.15,
+   "rrp": 1140.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.131579
+  },
+  "trodat-4926": {
+   "code": "4926",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "174048"
+   ],
+   "variants": 1,
+   "purchase": 765.42,
+   "rrp": 1530.84,
+   "flags": [],
+   "factor": 1.058243
+  },
+  "trodat-4926-ideal": {
+   "code": "4926 Ideal",
+   "family": "ideal",
+   "series": "Ideal (P2)",
+   "sap": [
+    "219179",
+    "219180",
+    "202767",
+    "202773",
+    "202770"
+   ],
+   "variants": 5,
+   "purchase": 506.78,
+   "rrp": 1013.56,
+   "flags": [
+    "НОВИНКА"
+   ],
+   "factor": 1.164213
+  },
+  "trodat-4927": {
+   "code": "4927",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "188200"
+   ],
+   "variants": 1,
+   "purchase": 641.31,
+   "rrp": 1120.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.133929
+  },
+  "trodat-4928": {
+   "code": "4928",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "53407"
+   ],
+   "review": "в прайсе только самонаборный вариант"
+  },
+  "trodat-4929": {
+   "code": "4929",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "53063"
+   ],
+   "variants": 1,
+   "purchase": 561.57,
+   "rrp": 1090.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.137615
+  },
+  "trodat-4931": {
+   "code": "4931",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "45197"
+   ],
+   "variants": 1,
+   "purchase": 413.32,
+   "rrp": 720.0,
+   "flags": [
+    "Акция: летние цены!"
+   ],
+   "factor": 1.291667
+  },
+  "trodat-4933": {
+   "code": "4933",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-4941": {
+   "code": "4941",
+   "family": "printy",
+   "series": "Printy",
+   "sap": [
+    "141436"
+   ],
+   "variants": 1,
+   "purchase": 737.77,
+   "rrp": 1475.54,
+   "flags": [],
+   "factor": 1.070794
+  },
+  "trodat-5200": {
+   "code": "5200",
+   "family": "professional",
+   "series": "Professional 4.0",
+   "sap": [
+    "121426"
+   ],
+   "variants": 1,
+   "purchase": 1428.48,
+   "rrp": 2856.96,
+   "flags": [],
+   "factor": 0.969562
+  },
+  "trodat-5203": {
+   "code": "5203",
+   "family": "professional",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-5204": {
+   "code": "5204",
+   "family": "professional",
+   "series": "Professional",
+   "sap": [
+    "127379"
+   ],
+   "variants": 1,
+   "purchase": 1744.33,
+   "rrp": 3488.66,
+   "flags": [
+    "Спец заказ"
+   ],
+   "factor": 0.948788
+  },
+  "trodat-52045-(5215)": {
+   "code": "52045 (5215)",
+   "family": "professional",
+   "series": "Professional",
+   "sap": [
+    "154379"
+   ],
+   "variants": 1,
+   "purchase": 1469.21,
+   "rrp": 2938.42,
+   "flags": [],
+   "factor": 0.966506
+  },
+  "trodat-5205": {
+   "code": "5205",
+   "family": "professional",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-5206": {
+   "code": "5206",
+   "family": "professional",
+   "series": "Professional",
+   "sap": [
+    "119966"
+   ],
+   "variants": 1,
+   "purchase": 1984.85,
+   "rrp": 3969.7,
+   "flags": [
+    "Спец заказ"
+   ],
+   "factor": 0.939618
+  },
+  "trodat-5207": {
+   "code": "5207",
+   "family": "professional",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-5208": {
+   "code": "5208",
+   "family": "professional",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-5211": {
+   "code": "5211",
+   "family": "professional",
+   "series": "Professional",
+   "sap": [
+    "173105",
+    "34970"
+   ],
+   "variants": 2,
+   "purchase": 3543.33,
+   "rrp": 7086.66,
+   "flags": [
+    "Спец заказ"
+   ],
+   "factor": 0.905927
+  },
+  "trodat-5212": {
+   "code": "5212",
+   "family": "professional",
+   "series": "Professional",
+   "sap": [
+    "173109",
+    "103267"
+   ],
+   "variants": 2,
+   "purchase": 3830.62,
+   "rrp": 7661.24,
+   "flags": [
+    "Спец заказ"
+   ],
+   "factor": 0.901943
+  },
+  "trodat-9342": {
+   "code": "9342",
+   "family": "micro",
+   "series": "Micro Printy",
+   "sap": [
+    "158842",
+    "158844",
+    "158943",
+    "217873",
+    "158921",
+    "217872",
+    "162758",
+    "217874",
+    "217875",
+    "217876"
+   ],
+   "variants": 10,
+   "purchase": 170.0,
+   "rrp": 340.0,
+   "flags": [
+    "Скидка не дается (круглые)",
+    "Спец заказ"
+   ],
+   "factor": 2.058824
+  },
+  "trodat-9411": {
+   "code": "9411",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9412": {
+   "code": "9412",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9413": {
+   "code": "9413",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9425": {
+   "code": "9425",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9430": {
+   "code": "9430",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9440": {
+   "code": "9440",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9511": {
+   "code": "9511",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  },
+  "trodat-9512": {
+   "code": "9512",
+   "family": "printy",
+   "sap": [],
+   "review": "нет в прайсе"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "mode": "per-item",
+ "ratio": 1.18,
+ "round": "up10",
+ "minPrice": 300,
+ "onMissing": "flag",
+ "brands": ["Trodat"],
+ "writePriceOld": false,
+ "_комментарий": "mode: per-item — у каждой позиции своя наценка к РРЦ из mapping.json; ratio — единый коэффициент ко всем; round: up10/up50/up100/none/down10; onMissing: keep — оставить цену, flag — дописать в note «нет в прайсе поставщика»"
+}

@@ -50,3 +50,11 @@ Next.js 16 (App Router, `output: "export"`), React 19, TypeScript, Tailwind 4.
 GitHub Actions → GitHub Pages, воркфлоу `.github/workflows/deploy.yml`.
 Пуш в `main`: `npm ci` → `npm run build` → `out/.nojekyll` → публикация.
 Сайт живёт в подпапке, поэтому сборке передаётся `NEXT_PUBLIC_BASE_PATH`.
+
+## Цены оснасток
+
+Цены в `content/mounts.json` обновляются из прайса поставщика (Trodat, xlsx из
+письма) скриптами в `scripts/prices/`: `trodat.py` разбирает файл в снапшот,
+`prices.py map` связывает позиции с карточками, `check` печатает отчёт,
+`apply --write` пересчитывает цены. Подробности, правило цены и известные
+расхождения ассортимента — в `docs/обновление-цен.md`.
